@@ -8,8 +8,8 @@
 * All SDKs for IoT development: [https://github.com/Azure/azure-iot-sdks](https://github.com/Azure/azure-iot-sdks)
 * Examples for Azure on Github: [https://github.com/Azure-Samples?language=javascript&page=1](https://github.com/Azure-Samples?language=javascript&page=1)
 * Command CLI for the windows IOT portal (raspberry pi): 
-1. [https://developer.microsoft.com/en-us/windows/iot/docs/commandlineutils](https://developer.microsoft.com/en-us/windows/iot/docs/commandlineutils)
-2. [https://developer.microsoft.com/en-us/windows/iot/docs/powershell](https://developer.microsoft.com/en-us/windows/iot/docs/powershell)
+[https://developer.microsoft.com/en-us/windows/iot/docs/commandlineutils](https://developer.microsoft.com/en-us/windows/iot/docs/commandlineutils)
+[https://developer.microsoft.com/en-us/windows/iot/docs/powershell](https://developer.microsoft.com/en-us/windows/iot/docs/powershell)
 
 ## Installation:
 
