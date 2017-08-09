@@ -15,7 +15,9 @@
 ## Documentations:
 
 ### Node.js:
-* IoTHub: [https://docs.microsoft.com/en-us/nodejs/api/overview/azure/iot-hub?view=azure-node-2.0.0](https://docs.microsoft.com/en-us/nodejs/api/overview/azure/iot-hub?view=azure-node-2.0.0)
+* IoTHub: 
+    * [https://docs.microsoft.com/en-us/nodejs/api/overview/azure/iot-hub?view=azure-node-2.0.0](https://docs.microsoft.com/en-us/nodejs/api/overview/azure/iot-hub?view=azure-node-2.0.0)
+    * [https://docs.microsoft.com/fr-fr/azure/iot-hub/](https://docs.microsoft.com/fr-fr/azure/iot-hub/)
 
 ## Installation:
 
