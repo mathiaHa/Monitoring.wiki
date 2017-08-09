@@ -11,6 +11,10 @@
     * [https://developer.microsoft.com/en-us/windows/iot/docs/commandlineutils](https://developer.microsoft.com/en-us/windows/iot/docs/commandlineutils)
     * [https://developer.microsoft.com/en-us/windows/iot/docs/powershell](https://developer.microsoft.com/en-us/windows/iot/docs/powershell)
 
+## Documentations:
+
+### Node.js
+
 ## Installation:
 
 ### Nodejs and npm: 
@@ -24,3 +28,4 @@ A [CLI tool to manage device identities in your IoT hub registry](https://github
 ## Tutorials
 
 * [https://sandervandevelde.wordpress.com/2017/06/26/azure-functions-as-watchdog-for-missing-telemetry-or-devices/](https://sandervandevelde.wordpress.com/2017/06/26/azure-functions-as-watchdog-for-missing-telemetry-or-devices/)
+* [Sample code](https://docs.microsoft.com/en-us/nodejs/azure/node-samples-services-iot?view=azure-node-2.0.0) for using Azure messaging and IoT with Node.js
