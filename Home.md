@@ -6,6 +6,7 @@
 ## Useful links
 
 * All SDKs for IoT development: [https://github.com/Azure/azure-iot-sdks](https://github.com/Azure/azure-iot-sdks)
+* Examples for Azure: [https://github.com/Azure-Samples?language=javascript&page=1](https://github.com/Azure-Samples?language=javascript&page=1)
 * Command CLI for the windows IOT portal (raspberry pi): [https://developer.microsoft.com/en-us/windows/iot/docs/commandlineutils](https://developer.microsoft.com/en-us/windows/iot/docs/commandlineutils)
 
 ## Installation:
