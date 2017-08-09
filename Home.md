@@ -18,5 +18,5 @@ We are using the .js sdk of azure for service, device and edge (gateway). Instal
 
 ### iothub-explorer: 
 A [CLI tool to manage device identities in your IoT hub registry](https://github.com/azure/iothub-explorer), send and receive messages and files from your devices, and monitor your IoT hub operations. Tutorials:
-    * [https://docs.microsoft.com/fr-fr/azure/iot-hub/iot-hub-explorer-cloud-device-messaging](https://docs.microsoft.com/fr-fr/azure/iot-hub/iot-hub-explorer-cloud-device-messaging)
-    * [https://docs.microsoft.com/fr-fr/azure/iot-hub/iot-hub-device-management-iothub-explorer](https://docs.microsoft.com/fr-fr/azure/iot-hub/iot-hub-device-management-iothub-explorer)
+* [https://docs.microsoft.com/fr-fr/azure/iot-hub/iot-hub-explorer-cloud-device-messaging](https://docs.microsoft.com/fr-fr/azure/iot-hub/iot-hub-explorer-cloud-device-messaging)
+* [https://docs.microsoft.com/fr-fr/azure/iot-hub/iot-hub-device-management-iothub-explorer](https://docs.microsoft.com/fr-fr/azure/iot-hub/iot-hub-device-management-iothub-explorer)
