@@ -4,7 +4,7 @@
 
 All SDKs for IoT development: [https://github.com/Azure/azure-iot-sdks](https://github.com/Azure/azure-iot-sdks)
 
-Installation:
+## Installation:
 
 ### Nodejs and npm: 
 We are using the .js sdk of azure for service, device and edge (gateway). Install node.js and npm from [https://nodejs.org/en/](https://nodejs.org/en/)
