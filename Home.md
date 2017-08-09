@@ -1,6 +1,7 @@
 # Monitoring Solution
 
 ![Azure IoT suite](https://docs.microsoft.com/fr-fr/azure/iot-suite/media/iot-suite-what-are-preconfigured-solutions/remote-monitoring-arch1.png)
+> https://docs.microsoft.com/fr-fr/azure/iot-suite/iot-suite-what-are-preconfigured-solutions
 
 ## Useful links
 
