@@ -1,0 +1,5 @@
+## Definitions
+### Programmable Logic Controller
+A [programmable logic controller](https://en.wikipedia.org/wiki/Programmable_logic_controller) (PLC), or programmable controller is an industrial digital computer which has been ruggedised and adapted for the control of manufacturing processes, such as assembly lines, or robotic devices, or any activity that requires high reliability control and ease of programming and process fault diagnosis.
+### Remote Terminal Unit
+A [remote terminal unit](https://en.wikipedia.org/wiki/Remote_terminal_unit) (RTU) is a microprocessor-controlled electronic device that interfaces objects in the physical world to a distributed control system or SCADA (supervisory control and data acquisition) system by transmitting telemetry data to a master system, and by using messages from the master supervisory system to control connected objects.[1] Other terms that may be used for RTU is remote telemetry unit or remote telecontrol unit.
