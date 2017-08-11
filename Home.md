@@ -29,6 +29,9 @@ A [CLI tool to manage device identities in your IoT hub registry](https://github
 * [https://docs.microsoft.com/fr-fr/azure/iot-hub/iot-hub-explorer-cloud-device-messaging](https://docs.microsoft.com/fr-fr/azure/iot-hub/iot-hub-explorer-cloud-device-messaging)
 * [https://docs.microsoft.com/fr-fr/azure/iot-hub/iot-hub-device-management-iothub-explorer](https://docs.microsoft.com/fr-fr/azure/iot-hub/iot-hub-device-management-iothub-explorer)
 
+### iothu-diagnostics:
+This [tool](https://github.com/Azure/iothub-diagnostics) is provided to help diagnose issues with a device connecting to Azure IoT Hubs.
+
 ## Tutorials
 
 * [https://sandervandevelde.wordpress.com/2017/06/26/azure-functions-as-watchdog-for-missing-telemetry-or-devices/](https://sandervandevelde.wordpress.com/2017/06/26/azure-functions-as-watchdog-for-missing-telemetry-or-devices/)
