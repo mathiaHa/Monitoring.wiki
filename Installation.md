@@ -11,3 +11,4 @@ https://developer.microsoft.com/en-us/windows/iot/samples/helloblinkynode
 https://developer.microsoft.com/en-us/windows/iot/Docs/PowerShell
 https://github.com/ms-iot/ntvsiot/releases/tag/node-chakra-7.0.0-pre8
 https://github.com/ms-iot/ntvsiot/releases/tag/v1.5.7
+https://blogs.windows.com/buildingapps/2015/05/12/bringing-node-js-to-windows-10-iot-core/#tFHUH1XZdbB2Uooy.97
