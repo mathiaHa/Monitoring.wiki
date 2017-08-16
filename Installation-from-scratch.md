@@ -1,0 +1,2 @@
+1. Install [Visual Studio Community 2017](https://www.visualstudio.com/fr/downloads/?rr=https%3A%2F%2Fwww.google.fr%2F)
+2. Install [.Net FrameWork 4.6 or higher](https://www.visualstudio.com/vs/support/visual-studio-requires-net-framework-4-6-higher/)
