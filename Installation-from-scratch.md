@@ -1,4 +1,4 @@
-![installation step 3](C:\Users\hauretouze_m\Bibliothèques\Images\installation-step_3.png)### Requirements
+### Requirements
 You should have a blank installation. I deleted every software of mirosft except PowerBI, OneDrive and Skype
 
 ### Install in this order:
